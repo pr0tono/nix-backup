@@ -4,13 +4,14 @@
     blender
     ddnet
     doomretro
-    dosbox
+    dosbox-x
     fluffychat
     gimp
     itch
     krita
     libreoffice
     localsend
+    lutris
     obs-studio
     obsidian
     onionshare
