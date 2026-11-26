@@ -1,5 +1,5 @@
 {
-  description = "vivobook 16 flake";
+  description = "protono's flake";
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     home-manager = {

@@ -10,6 +10,9 @@
   ];
     
   catppuccin = {
+    #temp
+    bat.enable = false;
+
     flavor = "mocha";
     accent = "rosewater";
     autoEnable = false;

@@ -54,7 +54,6 @@
         favoriteAnything.enable = true;
         findReply.enable = true;
         fixSpotifyEmbeds.enable = true;
-        fixYoutubeEmbeds.enable = true;
         fixImagesQuality.enable = true;
         fontLoader.enable = true;
         friendCodes.enable = true;
