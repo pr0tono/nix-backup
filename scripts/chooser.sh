@@ -234,7 +234,7 @@ main_menu() {
 	    	[ -n "$chosen" ] && /etc/nixos/scripts/chooser/twitchmpv.sh "$chosen"
 	    	;;
 	   "Movies")
-		/etc/nixos/scripts/chooser/movies.sh &
+		/etc/nixos/scripts/chooser/movies.sh
 		;;
 
 	   "Anime")

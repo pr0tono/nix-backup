@@ -34,4 +34,4 @@ ref=$(jq -r --argjson i "$index" '.results[$i].ref' <<<"$results")
 answer=$(printf 'Cancel\nPlay\n' | rofi -dmenu -i -p "Play \"$title\"?")
 [[ "$answer" == "Play" ]] || exit 0
 
-exec "$LOBSTER" play --ref "$ref" --detach
+exec kitty -e "$LOBSTER" play --ref "$ref" --detach
