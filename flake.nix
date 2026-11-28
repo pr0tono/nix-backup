@@ -19,7 +19,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };  
     catppuccin-nix = {
-      url = "github:catppuccin/nix";
+      url = "github:catppuccin/nix/aa70e775fdb4e998314dd64fb4cf66aeaa87f6dd";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
