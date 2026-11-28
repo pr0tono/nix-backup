@@ -1,6 +1,6 @@
 { pkgs, millennium, inputs, ... }: { # i love nixos
   imports = [
-    ./hardware-configuration.nix
+    "${inputs.self}/hardware-configuration.nix"
     "${inputs.self}/modules/services.nix"
     "${inputs.self}/modules/fonts.nix"
     "${inputs.self}/modules/nix-ld.nix"
