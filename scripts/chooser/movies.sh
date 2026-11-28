@@ -2,7 +2,7 @@
 # this is a lil wrapper script for https://github.com/billmal071/lobster using rofi
 set -euo pipefail
 
-LOBSTER="$HOME/bin/lobster"
+LOBSTER="/etc/nixos/scripts/lobster"
 
 query=$(rofi -dmenu -i -p "Search movies/shows")
 [[ -n "$query" ]] || exit 0
