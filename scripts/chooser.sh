@@ -221,7 +221,7 @@ main_menu() {
 
     case "$choice" in
 	"Watch")
-	modules=$(printf '%s\n' "YouTube" "Twitch" "Movies" "Anime" | rofi -dmenu -i -p "Watch")
+	modules=$(printf '%s\n' "YouTube" "Twitch" "Anime" | rofi -dmenu -i -p "Watch")
 	case "$modules" in
 
 	   "YouTube")
@@ -233,9 +233,6 @@ main_menu() {
 	    	chosen=$(echo "$channels" | rofi -dmenu -i -p "Twitch")
 	    	[ -n "$chosen" ] && /etc/nixos/scripts/chooser/twitchmpv.sh "$chosen"
 	    	;;
-	   "Movies")
-		/etc/nixos/scripts/chooser/movies.sh
-		;;
 
 	   "Anime")
 	    	/etc/nixos/scripts/chooser/ani-cli.sh --rofi &
