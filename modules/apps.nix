@@ -2,12 +2,14 @@
   home.packages = with pkgs; [
     android-tools
     blender
+    blockbench
     ddnet
     doomretro
     dosbox-x
     fluffychat
     gimp
     itch
+    kdePackages.kdenlive
     krita
     libreoffice
     localsend
