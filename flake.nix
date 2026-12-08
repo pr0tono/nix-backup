@@ -1,13 +1,9 @@
 {
   description = "protono's flake";
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    millennium = {
-      url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
+      url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixcord = {
@@ -28,7 +24,6 @@
     self,
     nixpkgs,
     home-manager,
-    millennium,
     nixcord,
     spicetify-nix,
     catppuccin-nix,
@@ -39,7 +34,6 @@
       specialArgs = {
         inherit 
           inputs
-          millennium 
           nixcord 
           spicetify-nix 
           catppuccin-nix;
@@ -52,7 +46,7 @@
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
           home-manager.backupFileExtension = "backup";
-          home-manager.extraSpecialArgs = { inherit inputs nixcord millennium spicetify-nix catppuccin-nix; };
+          home-manager.extraSpecialArgs = { inherit inputs nixcord spicetify-nix catppuccin-nix; };
           home-manager.users.protono = ./hosts/vivobook-16/home.nix;
         }
       ];

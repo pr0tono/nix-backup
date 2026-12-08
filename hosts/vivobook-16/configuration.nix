@@ -1,4 +1,4 @@
-{ pkgs, millennium, inputs, ... }: { # i love nixos
+{ pkgs, inputs, ... }: { # i love nixos
   imports = [
     "${inputs.self}/hardware-configuration.nix"
     "${inputs.self}/modules/services.nix"
@@ -92,7 +92,7 @@
     };
     steam = {
       enable = true;
-      package = pkgs.millennium-steam;
+      package = pkgs.steamWithMillennium;
       remotePlay.openFirewall = true;
       dedicatedServer.openFirewall = true;
     };
@@ -129,10 +129,7 @@
     };
   };
 
-  nixpkgs = {
-    config.allowUnfree = true;
-    overlays = [ millennium.overlays.default ];
-  };
+  nixpkgs.config.allowUnfree = true;
 
   zramSwap = {
     enable = true;
@@ -151,6 +148,5 @@
       "adbusers"
     ];
   };
-
-   system.stateVersion = "26.05";
+  system.stateVersion = "26.05";
  }

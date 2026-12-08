@@ -1,11 +1,11 @@
 { pkgs, ...} : { # programming languages thingy idk
   home.packages = with pkgs; [
+    beamPackages.elixir
     bison
     bun
     cargo
     cmake
     dotnet-sdk
-    elixir
     flex
     gcc
     gnumake
