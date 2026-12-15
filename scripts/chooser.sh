@@ -230,7 +230,7 @@ main_menu() {
 
 	   "Twitch")
 	    	channels=$(cat ~/.local/state/twitchmpv/recent_channels)
-	    	chosen=$(echo "$channels" | rofi -dmenu -i -p "Twitch")
+	    	chosen=$(echo "$channels" | rofi -dmenu -i -p "Input name of a streamer:")
 	    	[ -n "$chosen" ] && /etc/nixos/scripts/chooser/twitchmpv.sh "$chosen"
 	    	;;
 
