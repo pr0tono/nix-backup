@@ -18,6 +18,7 @@
   home.sessionVariables.EDITOR = "vim";
   home.packages = with pkgs; [
     alsa-lib
+    angryipscanner
     cbonsai
     hunspell
     hunspellDicts.en_US
