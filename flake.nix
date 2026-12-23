@@ -18,6 +18,10 @@
       url = "github:catppuccin/nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    oneclient = {
+      url = "github:ZaferOrucoglu/oneclient-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = {
@@ -27,6 +31,7 @@
     nixcord,
     spicetify-nix,
     catppuccin-nix,
+    oneclient,
     ...
   } @ inputs: {
     nixosConfigurations.vivobook-16 = nixpkgs.lib.nixosSystem {
@@ -36,7 +41,8 @@
           inputs
           nixcord 
           spicetify-nix 
-          catppuccin-nix;
+          catppuccin-nix
+          oneclient;
         };
 
       modules = [
@@ -46,7 +52,7 @@
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
           home-manager.backupFileExtension = "backup";
-          home-manager.extraSpecialArgs = { inherit inputs nixcord spicetify-nix catppuccin-nix; };
+          home-manager.extraSpecialArgs = { inherit inputs nixcord spicetify-nix catppuccin-nix oneclient; };
           home-manager.users.protono = ./hosts/vivobook-16/home.nix;
         }
       ];

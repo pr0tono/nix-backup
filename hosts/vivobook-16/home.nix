@@ -18,6 +18,7 @@
   home.sessionVariables.EDITOR = "vim";
   home.packages = with pkgs; [
     alsa-lib
+    inputs.oneclient.packages.${pkgs.stdenv.hostPlatform.system}.default
     angryipscanner
     cbonsai
     hunspell

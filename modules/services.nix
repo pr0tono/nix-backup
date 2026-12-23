@@ -47,6 +47,7 @@
       enable = true;
       drivers = with pkgs; [ splix hplip ];
     };
+    
     ipp-usb.enable = true;
     avahi = {
       enable = true;

@@ -1,11 +1,11 @@
 { pkgs, ...} : {
   programs.vim = {
     plugins = with pkgs.vimPlugins; [ 
+      ale
       auto-pairs 
       catppuccin-vim 
-      lightline-vim
       lightline-ale
-      ale
+      lightline-vim
     ];
     enable = true;
     settings = { 
