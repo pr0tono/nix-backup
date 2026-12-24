@@ -1,8 +1,11 @@
 { config, pkgs, ... }: {
   programs.nixcord = {
     enable = true;
-    discord.equicord.enable = true;
-    config = {
+    discord = {
+      electron.enable = true;
+      equicord.enable = true;
+    };
+      config = {
       useQuickCss = false;
       frameless = true;
       enabledThemes = [ "catppuccin-mocha.css" ];

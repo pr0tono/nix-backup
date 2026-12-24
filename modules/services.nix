@@ -66,6 +66,7 @@
     blueman.enable = true;
     tailscale.enable = true;
     udisks2.enable = true;
+    devmon.enable = true;
     fwupd.enable = true;
     tor.enable = true;
     fstrim.enable = true;
