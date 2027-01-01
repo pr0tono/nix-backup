@@ -1,10 +1,10 @@
 { config, pkgs, ... }: {
   programs.nixcord = {
     enable = true;
-    discord = {
-      electron.enable = true;
-      equicord.enable = true;
-    };
+    discord.electron = {
+      enable = true;
+      clientMod = "equicord";
+  };
       config = {
       useQuickCss = false;
       frameless = true;

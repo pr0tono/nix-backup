@@ -1,6 +1,6 @@
 { pkgs, ... }: {
   users.users.protono.packages = with pkgs; [
-    (python314.withPackages (ps: with ps; [ 
+    (python313.withPackages (ps: with ps; [ 
       beautifulsoup4
       cherrypy
       cherrypy-cors
